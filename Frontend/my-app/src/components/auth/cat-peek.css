@@ -1,0 +1,31 @@
+/* Кот целиком выезжает из-за верхнего края панели, без зазора */
+
+.auth-cat-peek {
+  position: absolute;
+  left: 50%;
+  bottom: 100%;
+  z-index: 0;
+  margin: 0;
+  padding: 0;
+  line-height: 0;
+  pointer-events: none;
+  transform: translateX(-50%) translateY(var(--cat-height, 200px));
+  transition: transform 0.55s cubic-bezier(0.33, 1, 0.68, 1);
+  will-change: transform;
+}
+
+.auth-cat-peek--visible {
+  transform: translateX(-50%) translateY(0);
+}
+
+.auth-cat-peek__img {
+  display: block;
+  width: min(220px, 44vw);
+  height: auto;
+  vertical-align: bottom;
+  margin: 0;
+  padding: 0;
+  user-select: none;
+  -webkit-user-drag: none;
+}
+

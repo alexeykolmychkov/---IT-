@@ -1,0 +1,43 @@
+.uploads-page {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.uploads-card {
+  width: min(480px, 100%);
+  background: #fff;
+  color: #0f172a;
+  border-radius: 16px;
+  padding: 28px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.theme-dark .uploads-card {
+  background: #120a24;
+  color: #f8fafc;
+  border: 1px solid rgba(255, 255, 255, 0.35);
+}
+
+.uploads-field span {
+  display: block;
+  font-size: 0.85rem;
+  margin-bottom: 6px;
+}
+
+.uploads-field input {
+  width: 100%;
+  padding: 12px;
+  border-radius: 8px;
+  border: 1px solid rgba(15, 23, 42, 0.2);
+  box-sizing: border-box;
+  background: transparent;
+  color: inherit;
+}
+
+.theme-dark .uploads-field input {
+  border-color: rgba(255, 255, 255, 0.35);
+  background: #1f0d3a;
+}

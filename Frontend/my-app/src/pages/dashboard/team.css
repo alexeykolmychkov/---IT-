@@ -1,0 +1,166 @@
+.team-page {
+  max-width: 640px;
+}
+
+.team-loading {
+  opacity: 0.8;
+}
+
+.team-msg {
+  color: #16a34a;
+  font-weight: 600;
+  margin-bottom: 12px;
+}
+
+.team-panel h2 {
+  margin: 0 0 6px;
+  font-size: 1.25rem;
+}
+
+.team-desc {
+  margin: 0;
+  opacity: 0.85;
+  font-size: 0.9rem;
+}
+
+.team-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 12px;
+  margin-bottom: 16px;
+}
+
+.team-badge {
+  background: #1f0d3a;
+  color: #fff;
+  padding: 4px 10px;
+  border-radius: 999px;
+  font-size: 0.8rem;
+  font-weight: 600;
+}
+
+.team-members {
+  list-style: none;
+  margin: 0 0 18px;
+  padding: 0;
+}
+
+.team-members li {
+  padding: 10px 0;
+  border-bottom: 1px solid rgba(128, 128, 128, 0.2);
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  align-items: baseline;
+}
+
+.team-members span {
+  opacity: 0.75;
+  font-size: 0.88rem;
+}
+
+.team-members em {
+  font-style: normal;
+  color: #60a5fa;
+  font-size: 0.85rem;
+}
+
+.team-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.team-btn {
+  width: auto;
+  padding: 10px 20px;
+}
+
+.team-btn-secondary {
+  padding: 10px 16px;
+  border-radius: 10px;
+  border: 1px solid rgba(128, 128, 128, 0.35);
+  background: transparent;
+  color: inherit;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.team-invite-box {
+  margin-top: 18px;
+  padding: 16px;
+  border-radius: 12px;
+  background: rgba(31, 13, 58, 0.08);
+  border: 1px dashed rgba(31, 13, 58, 0.3);
+}
+
+.theme-dark .team-invite-box {
+  background: rgba(255, 255, 255, 0.06);
+  border-color: rgba(255, 255, 255, 0.2);
+}
+
+.team-invite-code {
+  display: block;
+  font-size: 1.6rem;
+  letter-spacing: 0.2em;
+  font-weight: 700;
+  margin: 12px 0;
+  color: #1f0d3a;
+}
+
+.theme-dark .team-invite-code {
+  color: #93c5fd;
+}
+
+.team-tabs {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 16px;
+}
+
+.team-tabs button {
+  flex: 1;
+  padding: 12px;
+  border-radius: 12px;
+  border: 1px solid rgba(128, 128, 128, 0.25);
+  background: rgba(255, 255, 255, 0.2);
+  color: inherit;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.team-tabs button.active {
+  background: #1f0d3a;
+  color: #fff;
+  border-color: #1f0d3a;
+}
+
+.team-form .dashboard-field span {
+  display: block;
+  font-size: 0.85rem;
+  margin-bottom: 6px;
+  font-weight: 600;
+}
+
+.team-form textarea {
+  width: 100%;
+  max-width: 520px;
+  padding: 12px;
+  border-radius: 10px;
+  border: 1px solid rgba(128, 128, 128, 0.3);
+  box-sizing: border-box;
+  font: inherit;
+  color: inherit;
+  background: rgba(255, 255, 255, 0.15);
+}
+
+.team-join-details {
+  margin-top: 24px;
+  opacity: 0.85;
+}
+
+.team-join-hint {
+  font-size: 0.85rem;
+  margin: 8px 0 0;
+}

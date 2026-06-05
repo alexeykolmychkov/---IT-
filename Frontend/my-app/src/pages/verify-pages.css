@@ -1,0 +1,179 @@
+.verify-page {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.theme-light.verify-page {
+  background: #a7c7d7;
+}
+
+.theme-dark.verify-page {
+  background: #3d4f5f;
+}
+
+.verify-topbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 16px 20px;
+}
+
+.verify-brand {
+  font-weight: 800;
+  font-size: 1.25rem;
+  color: #1e40af;
+  letter-spacing: 0.05em;
+}
+
+.verify-brand-logo {
+  width: 58px;
+  height: 58px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.theme-dark .verify-brand {
+  color: #93c5fd;
+}
+
+.verify-layout {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 0;
+  padding: 0 20px 20px;
+  position: relative;
+  min-height: 0;
+}
+
+.verify-cat {
+  width: min(170px, 36vw);
+  height: auto;
+  object-fit: contain;
+  margin-top: 0;
+  z-index: 1;
+  pointer-events: none;
+  flex-shrink: 0;
+}
+
+.verify-panel {
+  position: relative;
+  z-index: 2;
+  width: 100%;
+  max-width: 420px;
+  border-radius: 16px;
+  padding: 24px 22px;
+  border: 1px solid rgba(255, 255, 255, 0.4);
+  box-shadow: 0 12px 40px rgba(15, 23, 42, 0.12);
+}
+
+.theme-light .verify-panel {
+  background: #ffffff;
+  color: #1e293b;
+}
+
+.theme-dark .verify-panel {
+  background: #120a24;
+  color: #f8fafc;
+  border-color: rgba(255, 255, 255, 0.35);
+}
+
+.verify-panel__form {
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+}
+
+.verify-panel__form h1 {
+  font-size: 1.1rem;
+  font-weight: 600;
+  margin: 0 0 8px;
+  text-align: center;
+}
+
+.verify-hint {
+  opacity: 0.8;
+  font-size: 0.9rem;
+  margin: 0 0 14px;
+  text-align: center;
+}
+
+.verify-dev-code {
+  background: rgba(31, 13, 58, 0.1);
+  border: 1px dashed rgba(31, 13, 58, 0.35);
+  padding: 10px 12px;
+  border-radius: 10px;
+  font-size: 0.88rem;
+  text-align: center;
+  margin: 0 0 12px;
+}
+
+.theme-dark .verify-dev-code {
+  background: rgba(255, 255, 255, 0.08);
+  border-color: rgba(255, 255, 255, 0.25);
+}
+
+.verify-dev-note {
+  display: block;
+  font-size: 0.75rem;
+  opacity: 0.75;
+  margin-top: 4px;
+}
+
+.verify-code-input {
+  width: 100%;
+  text-align: center;
+  font-size: 1.4rem;
+  letter-spacing: 0.25em;
+  padding: 12px;
+  border-radius: 10px;
+  border: 1px solid rgba(15, 23, 42, 0.2);
+  margin-bottom: 12px;
+  box-sizing: border-box;
+}
+
+.theme-dark .verify-code-input {
+  background: #1f0d3a;
+  border-color: rgba(255, 255, 255, 0.35);
+  color: #fff;
+}
+
+.verify-channel {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 12px;
+}
+
+.verify-channel button {
+  flex: 1;
+  padding: 10px;
+  border-radius: 10px;
+  border: 1px solid rgba(15, 23, 42, 0.2);
+  background: rgba(255, 255, 255, 0.5);
+  color: inherit;
+  cursor: pointer;
+}
+
+.verify-channel button.is-active {
+  background: #1f0d3a;
+  color: #fff;
+  border-color: #1f0d3a;
+}
+
+.verify-send-btn {
+  margin-bottom: 10px;
+}
+
+.verify-info {
+  color: #16a34a;
+  font-size: 0.88rem;
+  text-align: center;
+  margin: 0 0 8px;
+}
+
+.verify-panel .auth-submit {
+  width: 100%;
+}

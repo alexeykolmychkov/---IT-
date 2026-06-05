@@ -1,0 +1,114 @@
+.cases-page {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.cases-page .dashboard-page-title {
+  text-align: center;
+}
+
+.cases-empty {
+  opacity: 0.85;
+  max-width: 480px;
+  text-align: center;
+}
+
+.cases-grid-dynamic {
+  width: 100%;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+  gap: 18px;
+  max-width: 960px;
+}
+
+.case-card-dynamic {
+  min-height: 120px;
+  border-radius: 16px;
+  border: 2px solid transparent;
+  background: rgba(255, 255, 255, 0.12);
+  padding: 20px;
+  text-align: center;
+  color: inherit;
+  cursor: default;
+  transition: border-color 0.2s, box-shadow 0.2s;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.theme-light .case-card-dynamic {
+  background: rgba(255, 255, 255, 0.45);
+  border-color: rgba(15, 23, 42, 0.1);
+}
+
+.case-card-dynamic.is-selected {
+  border-color: #3b82f6;
+  box-shadow: 0 0 0 2px rgba(59, 130, 246, 0.35);
+}
+
+.case-card-dynamic h3 {
+  margin: 0 0 8px;
+  font-size: 1.05rem;
+}
+
+.case-card-dynamic p {
+  margin: 0;
+  opacity: 0.85;
+  font-size: 0.9rem;
+  line-height: 1.4;
+}
+
+.case-card-event {
+  opacity: 0.85;
+  font-size: 0.82rem;
+  margin-top: -4px;
+}
+
+.case-card-spots {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
+  font-size: 0.88rem;
+  opacity: 0.95;
+}
+
+.case-register-btn {
+  margin-top: auto;
+  padding: 10px 14px;
+  border-radius: 12px;
+  border: 1px solid rgba(255, 255, 255, 0.35);
+  background: rgba(31, 13, 58, 0.08);
+  color: inherit;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.theme-light .case-register-btn {
+  background: rgba(31, 13, 58, 0.12);
+  border-color: rgba(15, 23, 42, 0.15);
+}
+
+.case-register-btn:disabled {
+  opacity: 0.55;
+  cursor: not-allowed;
+}
+
+.case-leave-btn {
+  padding: 8px 12px;
+  border-radius: 12px;
+  border: none;
+  background: rgba(239, 68, 68, 0.15);
+  color: inherit;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.cases-error {
+  margin: 0 0 16px;
+  padding: 10px 12px;
+  border-radius: 12px;
+  background: rgba(239, 68, 68, 0.15);
+  border: 1px solid rgba(239, 68, 68, 0.35);
+}
